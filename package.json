@@ -1,0 +1,27 @@
+{
+  "name": "booking-sync",
+  "version": "1.0.0",
+  "description": "야놀자/여기어때/네이버예약/에어비앤비 예약을 이메일로 자동 감지하고, 다른 채널 차단을 원클릭으로 도와주는 통합 대시보드",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json && node -e \"require('fs').cpSync('src/public','dist/public',{recursive:true})\"",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "imapflow": "^1.0.171",
+    "mailparser": "^3.7.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/express": "^4.17.21",
+    "@types/mailparser": "^3.4.6",
+    "@types/node": "^22.5.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4"
+  }
+}

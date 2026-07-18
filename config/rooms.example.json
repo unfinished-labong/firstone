@@ -1,0 +1,25 @@
+{
+  "_설명": "room마다 4개 사이트에서 실제로 쓰이는 객실/상품명을 aliases에 그대로 적어주세요. 예약 메일 안에 이 문자열이 포함되어 있으면 해당 room으로 자동 매칭됩니다. 이 파일을 복사해서 config/rooms.json 으로 저장한 뒤 실제 값으로 바꿔서 쓰세요.",
+  "rooms": [
+    {
+      "key": "room1",
+      "displayName": "101호",
+      "aliases": {
+        "yanolja": ["101호"],
+        "yeogieottae": ["101호"],
+        "naver": ["101호"],
+        "airbnb": ["Room 101"]
+      }
+    },
+    {
+      "key": "room2",
+      "displayName": "102호",
+      "aliases": {
+        "yanolja": ["102호"],
+        "yeogieottae": ["102호"],
+        "naver": ["102호"],
+        "airbnb": ["Room 102"]
+      }
+    }
+  ]
+}
