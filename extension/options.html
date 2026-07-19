@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <title>댓글 아카이브 전체 관리</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>댓글 아카이브 전체 관리</h1>
+      <p class="hint">
+        이 확장 프로그램은 사용자가 로그인해서 실제로 보고 있는 페이지의 내용만 저장합니다.
+        서버나 백그라운드에서 몰래 카페를 크롤링하지 않습니다. 모든 데이터는 이 브라우저에만 저장됩니다.
+      </p>
+
+      <div class="toolbar">
+        <input id="search-input" type="text" placeholder="검색 (공백으로 여러 단어 AND 검색)" />
+        <span id="result-count"></span>
+        <div class="spacer"></div>
+        <button id="export-btn">JSON으로 내보내기</button>
+        <label class="file-btn">
+          JSON 가져오기
+          <input id="import-input" type="file" accept="application/json" hidden />
+        </label>
+        <button id="clear-btn" class="danger">전체 삭제</button>
+      </div>
+
+      <table id="result-table">
+        <thead>
+          <tr>
+            <th>출처</th>
+            <th>내용</th>
+            <th>저장일</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="result-body"></tbody>
+      </table>
+
+      <p id="empty-state" class="empty-state" hidden>저장된 댓글이 없습니다.</p>
+    </main>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

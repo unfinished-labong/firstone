@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <title>댓글 아카이브 검색</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>댓글 아카이브 검색</h1>
+      <button id="scan-btn" title="현재 탭에서 댓글로 보이는 텍스트를 자동으로 찾아 저장합니다">
+        이 페이지 자동 수집
+      </button>
+    </header>
+
+    <div class="search-row">
+      <input id="search-input" type="text" placeholder="저장된 댓글에서 검색 (공백으로 여러 단어 AND 검색)" autofocus />
+      <span id="result-count"></span>
+    </div>
+
+    <p id="status-line" class="status-line" hidden></p>
+
+    <ul id="result-list"></ul>
+
+    <p id="empty-state" class="empty-state" hidden>
+      아직 저장된 댓글이 없습니다.<br />
+      댓글 텍스트를 드래그해서 <b>우클릭 → "선택한 텍스트를 댓글 아카이브에 저장"</b>을 누르거나,
+      상단의 <b>"이 페이지 자동 수집"</b> 버튼을 눌러보세요.
+    </p>
+
+    <footer>
+      <a href="options.html" target="_blank" id="manage-link">전체 관리 / 내보내기 / 가져오기</a>
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
